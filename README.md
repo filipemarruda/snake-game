@@ -21,10 +21,10 @@ A multiplayer snake game with real-time gameplay. The server is Node.js with Exp
    npm install
    ```
 
-2. Create a `.env` file with the database connection string:
+2. Create a `.env` file from the example and set the database connection string:
 
    ```
-   DATABASE_URL="mysql://user:password@localhost:3306/snake"
+   cp .env.example .env
    ```
 
 3. Generate the Prisma client and apply the migrations:
