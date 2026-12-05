@@ -8,6 +8,7 @@
     "start": "node build/server.js",
     "dev": "NODE_ENV=development node build/server.js",
     "build": "npx tsc --skipLibCheck && webpack",
+    "test": "npx tsc --skipLibCheck && node --test \"test/**/*.test.js\"",
     "build:prod": "npm run prisma:generate && npm run build && mkdir -p dist && cp -r build/*.js public/* dist/ && cp package.prod.json dist/package.json",
     "start:prod": "NODE_ENV=production node dist/server.js",
     "dev:watch": "concurrently \"npx tsc:watch\" \"webpack --watch\" \"npm run live\"",

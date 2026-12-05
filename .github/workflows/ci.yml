@@ -28,3 +28,6 @@ jobs:
 
       - name: Typecheck and build (tsc + webpack)
         run: npm run build
+
+      - name: Unit tests
+        run: npm test
