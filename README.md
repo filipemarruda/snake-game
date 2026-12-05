@@ -48,6 +48,7 @@ The server listens on port 3000 unless `PORT` is set.
 | Script | What it does |
 | --- | --- |
 | `npm run build` | Compiles the server with `tsc` and bundles the client with webpack |
+| `npm test` | Compiles with `tsc` and runs the game logic unit tests in `test/` (Node's built-in test runner; run `npx prisma generate` once first) |
 | `npm start` | Runs the compiled server (`build/server.js`) |
 | `npm run dev` | Runs the server with `NODE_ENV=development` (debug logging) |
 | `npm run dev:watch` | Rebuilds on change and serves the client with live-server |
